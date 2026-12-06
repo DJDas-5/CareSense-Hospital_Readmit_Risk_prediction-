@@ -22,9 +22,5 @@ out/
 Thumbs.db
 .vscode/
 
-# Do not commit raw patient-level dataset CSVs
-backend/*.csv
-data/*.csv
-
-# FAISS index is ~147 MB; use Git LFS or supply locally
+# Large model artifact: distribute via Git LFS or a GitHub Release asset
 backend/artifacts/faiss_index.bin

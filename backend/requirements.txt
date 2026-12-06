@@ -1,0 +1,12 @@
+# Tested project runtime target: Python 3.10 or 3.11
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+scikit-learn
+xgboost
+faiss-cpu
+joblib
+torch
+transformers

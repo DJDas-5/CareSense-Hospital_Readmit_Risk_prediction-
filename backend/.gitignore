@@ -1,0 +1,16 @@
+# Large FAISS index is distributed separately (GitHub ordinary file limit: 100 MB)
+artifacts/faiss_index.bin
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local source CSVs used by the training notebook (not committed)
+admissions.csv
+billing.csv
+diagnoses.csv
+hospitals.csv
+patients.csv
