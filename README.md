@@ -29,7 +29,13 @@ CareSense is a group-built prototype that combines a Next.js web application wit
 - [Limitations and responsible use](#limitations-and-responsible-use)
 - [Team and project work](#team-and-project-work)
 
-## Application preview
+## Application preview 
+
+### Full Project Demonstration
+
+
+https://github.com/user-attachments/assets/202352be-40c1-4306-bcf5-b2035166d7a0
+
 
 ### Overview dashboard
 
