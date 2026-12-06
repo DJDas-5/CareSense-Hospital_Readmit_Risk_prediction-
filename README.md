@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
 </p>
 
-> **Responsible use:** CareSense is an educational prototype, not a clinically validated medical device. Predictions are estimates for review, not diagnoses or treatment recommendations. Do not use this project to make real patient-care decisions or submit identifiable patient information.
+> **Responsible use:** CareSense is an educational prototype, not a clinically validated medical device. Predictions are estimates for review, not diagnoses or treatment recommendations. Do not use this project to make real patient-care decisions or submit identifiable patient information. 
 
 ---
 
