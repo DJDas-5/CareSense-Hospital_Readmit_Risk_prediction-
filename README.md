@@ -351,17 +351,6 @@ The notebook reports results for selected configurations using a stratified 80/2
 - Real-world use would require privacy and security controls, clinical governance, external validation, monitoring, and integration testing.
 - Do not upload real patient records, identifiable health data, credentials, or private environment files to this repository.
 
-## Team
-
-**Group 3 — CareSense: AI Clinical Intelligence**
-
-- Divya Jyoti Das
-- Soumya Ranjan Pradhan
-- Aman Ahemad Khan
-- Chidananda Sahoo
-
-The group project covers data preparation and feature engineering, model experimentation and evaluation, MiniLM/FAISS retrieval, FastAPI inference, and the Next.js user interface. Individual task ownership is not listed because responsibilities should be confirmed by the team before being attributed.
-
 ---
 
 <p align="center">
